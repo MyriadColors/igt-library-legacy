@@ -1,17 +1,17 @@
-import { SaveData } from '@/ig-template/tools/saving/SaveData';
-import { AchievementId } from '@/ig-template/features/achievements/AchievementId';
+import type { AchievementId } from "@/ig-template/features/achievements/AchievementId";
+import type { SaveData } from "@/ig-template/tools/saving/SaveData";
 
 /**
  * Unlocked achievements are saved as a list of keys
  */
 export class AchievementsSaveData implements SaveData {
-  list: AchievementId[];
+	list: AchievementId[];
 
-  constructor() {
-    this.list = [];
-  }
+	constructor() {
+		this.list = [];
+	}
 
-  addAchievement(key: AchievementId): void {
-    this.list.push(key);
-  }
+	addAchievement(key: AchievementId): void {
+		this.list.push(key);
+	}
 }
