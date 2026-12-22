@@ -1,8 +1,8 @@
-import { AbstractSpecialEvent } from "@/ig-template/features/special-events/AbstractSpecialEvent";
-import { SpecialEventDateState } from "@/ig-template/features/special-events/SpecialEventDateState";
-import type { SpecialEventId } from "@/ig-template/features/special-events/SpecialEventId";
-import { NoRequirement } from "@/ig-template/tools/requirements/NoRequirement";
-import type { Requirement } from "@/ig-template/tools/requirements/Requirement";
+import { AbstractSpecialEvent } from "./AbstractSpecialEvent";
+import { SpecialEventDateState } from "./SpecialEventDateState";
+import type { SpecialEventId } from "./SpecialEventId";
+import { NoRequirement } from "../../tools/requirements/NoRequirement";
+import type { Requirement } from "../../tools/requirements/Requirement";
 
 /**
  * A special event with a set start and end date.

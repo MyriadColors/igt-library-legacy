@@ -1,5 +1,5 @@
-import type { AchievementId } from "@/ig-template/features/achievements/AchievementId";
-import type { SaveData } from "@/ig-template/tools/saving/SaveData";
+import type { AchievementId } from "./AchievementId";
+import type { SaveData } from "../../tools/saving/SaveData";
 
 /**
  * Unlocked achievements are saved as a list of keys

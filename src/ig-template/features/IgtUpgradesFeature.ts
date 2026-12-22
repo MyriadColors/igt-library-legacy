@@ -1,9 +1,9 @@
-import { IgtFeature } from "@/ig-template/features/IgtFeature";
-import type { IgtWallet } from "@/ig-template/features/wallet/IgtWallet";
-import type { IgtFeatures } from "@/ig-template/IgtFeatures";
-import type { UpgradesFeatureSaveData } from "@/ig-template/tools/saving/UpgradesFeatureSaveData";
-import type { IgtAbstractUpgrade } from "@/ig-template/tools/upgrades/IgtAbstractUpgrade";
-import type { UpgradeId } from "@/ig-template/tools/upgrades/UpgradeId";
+import { IgtFeature } from "./IgtFeature";
+import type { IgtWallet } from "./wallet/IgtWallet";
+import type { IgtFeatures } from "../IgtFeatures";
+import type { UpgradesFeatureSaveData } from "../tools/saving/UpgradesFeatureSaveData";
+import type { IgtAbstractUpgrade } from "../tools/upgrades/IgtAbstractUpgrade";
+import type { UpgradeId } from "../tools/upgrades/UpgradeId";
 
 /**
  * An abstract class for all features that need to buy Upgrades

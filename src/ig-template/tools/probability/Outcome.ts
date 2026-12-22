@@ -1,5 +1,5 @@
-import { NoRequirement } from "@/ig-template/tools/requirements/NoRequirement";
-import type { Requirement } from "@/ig-template/tools/requirements/Requirement";
+import { NoRequirement } from "../requirements/NoRequirement";
+import type { Requirement } from "../requirements/Requirement";
 
 export class Outcome<T> {
 	public item: T;

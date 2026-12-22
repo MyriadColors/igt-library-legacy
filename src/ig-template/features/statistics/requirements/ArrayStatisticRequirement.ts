@@ -1,5 +1,5 @@
-import type { ArrayStatistic } from "@/ig-template/features/statistics/ArrayStatistic";
-import { Requirement } from "@/ig-template/tools/requirements/Requirement";
+import type { ArrayStatistic } from "../ArrayStatistic";
+import { Requirement } from "../../../tools/requirements/Requirement";
 
 export class ArrayStatisticRequirement extends Requirement {
 	statistic: ArrayStatistic;

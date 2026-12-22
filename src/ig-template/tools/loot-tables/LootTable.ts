@@ -1,7 +1,7 @@
-import type { IgtLootEntry } from "@/ig-template/tools/loot-tables/entries/IgtLootEntry";
-import type { LootTableId } from "@/ig-template/tools/loot-tables/LootTableId";
-import type { IgtLoot } from "@/ig-template/tools/loot-tables/rewards/IgtLoot";
-import { Random } from "@/ig-template/tools/probability/Random";
+import type { IgtLootEntry } from "./entries/IgtLootEntry";
+import type { LootTableId } from "./LootTableId";
+import type { IgtLoot } from "./rewards/IgtLoot";
+import { Random } from "../probability/Random";
 
 export class LootTable {
 	id: LootTableId;

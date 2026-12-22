@@ -1,4 +1,4 @@
-import { Random } from "@/ig-template/tools/probability/Random";
+import { Random } from "./Random";
 
 export class IntRange {
 	min: number;

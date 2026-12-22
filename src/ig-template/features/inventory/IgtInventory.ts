@@ -1,16 +1,16 @@
 import { cloneDeep } from "lodash-es";
 import { EventDispatcher, type IEvent } from "strongly-typed-events";
-import { IgtFeature } from "@/ig-template/features/IgtFeature";
-import type { InventorySaveData } from "@/ig-template/features/inventory/InventorySaveData";
-import { InventorySlot } from "@/ig-template/features/inventory/InventorySlot";
-import type { InventorySlotSaveData } from "@/ig-template/features/inventory/InventorySlotSaveData";
-import { AbstractConsumable } from "@/ig-template/features/items/AbstractConsumable";
-import type { AbstractItem } from "@/ig-template/features/items/AbstractItem";
-import { EmptyItem } from "@/ig-template/features/items/EmptyItem";
-import type { IgtItemList } from "@/ig-template/features/items/IgtItemList";
-import type { ItemAmount } from "@/ig-template/features/items/ItemAmount";
-import type { ItemId } from "@/ig-template/features/items/ItemId";
-import type { IgtFeatures } from "@/ig-template/IgtFeatures";
+import { IgtFeature } from "../IgtFeature";
+import type { InventorySaveData } from "./InventorySaveData";
+import { InventorySlot } from "./InventorySlot";
+import type { InventorySlotSaveData } from "./InventorySlotSaveData";
+import { AbstractConsumable } from "../items/AbstractConsumable";
+import type { AbstractItem } from "../items/AbstractItem";
+import { EmptyItem } from "../items/EmptyItem";
+import type { IgtItemList } from "../items/IgtItemList";
+import type { ItemAmount } from "../items/ItemAmount";
+import type { ItemId } from "../items/ItemId";
+import type { IgtFeatures } from "../../IgtFeatures";
 
 export class IgtInventory extends IgtFeature {
 	slotCount: number;

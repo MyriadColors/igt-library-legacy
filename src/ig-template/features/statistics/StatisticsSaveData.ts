@@ -1,4 +1,4 @@
-import type { StatisticId } from "@/ig-template/features/statistics/StatisticId";
+import type { StatisticId } from "./StatisticId";
 import type { StatisticsValue } from "./StatisticsValueType";
 
 export class StatisticsSaveData {

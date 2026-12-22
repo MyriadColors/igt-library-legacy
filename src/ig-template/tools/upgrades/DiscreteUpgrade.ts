@@ -1,8 +1,8 @@
-import { Currency } from "@/ig-template/features/wallet/Currency";
-import type { CurrencyType } from "@/ig-template/features/wallet/CurrencyType";
-import { IgtAbstractUpgrade } from "@/ig-template/tools/upgrades/IgtAbstractUpgrade";
-import type { UpgradeId } from "@/ig-template/tools/upgrades/UpgradeId";
-import type { UpgradeType } from "@/ig-template/tools/upgrades/UpgradeType";
+import { Currency } from "../../features/wallet/Currency";
+import type { CurrencyType } from "../../features/wallet/CurrencyType";
+import { IgtAbstractUpgrade } from "./IgtAbstractUpgrade";
+import type { UpgradeId } from "./UpgradeId";
+import type { UpgradeType } from "./UpgradeType";
 
 export class DiscreteUpgrade extends IgtAbstractUpgrade {
 	costList: Currency[] = [];

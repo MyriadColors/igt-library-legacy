@@ -1,5 +1,5 @@
-import type { RedeemableCodeId } from "@/ig-template/features/codes/RedeemableCodeId";
-import type { SaveData } from "@/ig-template/tools/saving/SaveData";
+import type { RedeemableCodeId } from "./RedeemableCodeId";
+import type { SaveData } from "../../tools/saving/SaveData";
 
 /**
  * Redeemed codes are saved as a list of keys

@@ -1,8 +1,8 @@
-import { IgtFeature } from "@/ig-template/features/IgtFeature";
-import type { Setting } from "@/ig-template/features/settings/Setting";
-import type { SettingId } from "@/ig-template/features/settings/SettingId";
-import type { SettingsSaveData } from "@/ig-template/features/settings/SettingsSaveData";
-import type { SettingsValue } from "@/ig-template/features/settings/SettingsValueType";
+import { IgtFeature } from "../IgtFeature";
+import type { Setting } from "./Setting";
+import type { SettingId } from "./SettingId";
+import type { SettingsSaveData } from "./SettingsSaveData";
+import type { SettingsValue } from "./SettingsValueType";
 
 export class IgtSettings extends IgtFeature {
 	list: Setting[];

@@ -1,5 +1,5 @@
-import type { IgtWallet } from "@/ig-template/features/wallet/IgtWallet";
-import type { BoosterTier } from "@/ig-template/tools/boosters/BoosterTier";
+import type { IgtWallet } from "../../features/wallet/IgtWallet";
+import type { BoosterTier } from "./BoosterTier";
 
 export class Booster {
 	protected readonly _wallet: IgtWallet;

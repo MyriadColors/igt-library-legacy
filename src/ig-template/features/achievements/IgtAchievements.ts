@@ -2,10 +2,10 @@ import {
 	type ISimpleEvent,
 	SimpleEventDispatcher,
 } from "strongly-typed-events";
-import type { Achievement } from "@/ig-template/features/achievements/Achievement";
-import type { AchievementId } from "@/ig-template/features/achievements/AchievementId";
-import { AchievementsSaveData } from "@/ig-template/features/achievements/AchievementSaveData";
-import { IgtFeature } from "@/ig-template/features/IgtFeature";
+import type { Achievement } from "./Achievement";
+import type { AchievementId } from "./AchievementId";
+import { AchievementsSaveData } from "./AchievementSaveData";
+import { IgtFeature } from "../IgtFeature";
 
 export class IgtAchievements extends IgtFeature {
 	list: Record<AchievementId, Achievement>;

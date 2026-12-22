@@ -1,8 +1,8 @@
-import { Setting } from "@/ig-template/features/settings/Setting";
-import type { SettingId } from "@/ig-template/features/settings/SettingId";
-import type { SettingOption } from "@/ig-template/features/settings/SettingOption";
-import type { SettingsValue } from "@/ig-template/features/settings/SettingsValueType";
-import type { Requirement } from "@/ig-template/tools/requirements/Requirement";
+import { Setting } from "./Setting";
+import type { SettingId } from "./SettingId";
+import type { SettingOption } from "./SettingOption";
+import type { SettingsValue } from "./SettingsValueType";
+import type { Requirement } from "../../tools/requirements/Requirement";
 
 export class MultipleChoiceSetting extends Setting {
 	constructor(

@@ -1,6 +1,6 @@
-import type { IgtWallet } from "@/ig-template/features/wallet";
-import type { FeatureConstructor } from "@/ig-template/mixins/Mixins";
-import type { IgtAbstractUpgrade } from "@/ig-template/tools/upgrades";
+import type { IgtWallet } from "../features/wallet";
+import type { FeatureConstructor } from "./Mixins";
+import type { IgtAbstractUpgrade } from "../tools/upgrades";
 
 export function AddWallet<TBase extends FeatureConstructor>(Base: TBase) {
 	abstract class AddWallet extends Base {

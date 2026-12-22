@@ -1,4 +1,4 @@
-import { AbstractField } from "@/ig-template/developer-panel/fields/AbstractField";
+import { AbstractField } from "./AbstractField";
 
 export class RangeField extends AbstractField {
 	min: number;

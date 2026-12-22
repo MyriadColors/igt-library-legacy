@@ -1,8 +1,8 @@
-import type { SettingId } from "@/ig-template/features/settings/SettingId";
-import type { SettingOption } from "@/ig-template/features/settings/SettingOption";
-import type { SettingsValue } from "@/ig-template/features/settings/SettingsValueType";
-import { NoRequirement } from "@/ig-template/tools/requirements/NoRequirement";
-import type { Requirement } from "@/ig-template/tools/requirements/Requirement";
+import type { SettingId } from "./SettingId";
+import type { SettingOption } from "./SettingOption";
+import type { SettingsValue } from "./SettingsValueType";
+import { NoRequirement } from "../../tools/requirements/NoRequirement";
+import type { Requirement } from "../../tools/requirements/Requirement";
 
 export abstract class Setting {
 	id: SettingId;

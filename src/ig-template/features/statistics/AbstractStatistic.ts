@@ -1,5 +1,5 @@
-import type { StatisticId } from "@/ig-template/features/statistics/StatisticId";
-import type { StatisticsValue } from "@/ig-template/features/statistics/StatisticsValueType";
+import type { StatisticId } from "./StatisticId";
+import type { StatisticsValue } from "./StatisticsValueType";
 
 export abstract class AbstractStatistic {
 	id: StatisticId;

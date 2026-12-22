@@ -1,6 +1,6 @@
-import type { KeyItemId } from "@/ig-template/features/key-items/KeyItemId";
-import { NoRequirement } from "@/ig-template/tools/requirements/NoRequirement";
-import type { Requirement } from "@/ig-template/tools/requirements/Requirement";
+import type { KeyItemId } from "./KeyItemId";
+import { NoRequirement } from "../../tools/requirements/NoRequirement";
+import type { Requirement } from "../../tools/requirements/Requirement";
 
 export class KeyItem {
 	id: KeyItemId;

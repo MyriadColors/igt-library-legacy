@@ -1,4 +1,4 @@
-import { Requirement } from "@/ig-template/tools/requirements/Requirement";
+import { Requirement } from "./Requirement";
 
 export class CustomRequirement extends Requirement {
 	private readonly _hintText: string;

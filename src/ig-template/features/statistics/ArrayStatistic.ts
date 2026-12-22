@@ -1,5 +1,5 @@
-import { AbstractStatistic } from "@/ig-template/features/statistics/AbstractStatistic";
-import type { StatisticId } from "@/ig-template/features/statistics/StatisticId";
+import { AbstractStatistic } from "./AbstractStatistic";
+import type { StatisticId } from "./StatisticId";
 
 export class ArrayStatistic extends AbstractStatistic {
 	value: number[];

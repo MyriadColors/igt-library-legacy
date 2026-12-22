@@ -1,8 +1,8 @@
-import { SpecialEvent } from "@/ig-template/features/special-events/SpecialEvent";
-import type { SpecialEventId } from "@/ig-template/features/special-events/SpecialEventId";
-import { NoRequirement } from "@/ig-template/tools/requirements/NoRequirement";
-import type { Requirement } from "@/ig-template/tools/requirements/Requirement";
-import { DateHelper } from "@/ig-template/util/DateHelper";
+import { SpecialEvent } from "./SpecialEvent";
+import type { SpecialEventId } from "./SpecialEventId";
+import { NoRequirement } from "../../tools/requirements/NoRequirement";
+import type { Requirement } from "../../tools/requirements/Requirement";
+import { DateHelper } from "../../util/DateHelper";
 
 /**
  * A special event that happens weekly.

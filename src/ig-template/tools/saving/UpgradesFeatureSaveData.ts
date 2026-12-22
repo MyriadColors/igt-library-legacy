@@ -1,5 +1,5 @@
-import type { SaveData } from "@/ig-template/tools/saving/SaveData";
-import type { UpgradeSaveData } from "@/ig-template/tools/upgrades/UpgradeSaveData";
+import type { SaveData } from "./SaveData";
+import type { UpgradeSaveData } from "../upgrades/UpgradeSaveData";
 
 export interface UpgradesFeatureSaveData extends SaveData {
 	upgrades: UpgradeSaveData[];

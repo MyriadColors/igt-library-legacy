@@ -2,10 +2,10 @@ import {
 	type ISimpleEvent,
 	SimpleEventDispatcher,
 } from "strongly-typed-events";
-import { IgtFeature } from "@/ig-template/features/IgtFeature";
-import type { AbstractSpecialEvent } from "@/ig-template/features/special-events/AbstractSpecialEvent";
-import { WeeklySpecialEvent } from "@/ig-template/features/special-events/WeeklySpecialEvent";
-import type { SaveData } from "@/ig-template/tools/saving/SaveData";
+import { IgtFeature } from "../IgtFeature";
+import type { AbstractSpecialEvent } from "./AbstractSpecialEvent";
+import { WeeklySpecialEvent } from "./WeeklySpecialEvent";
+import type { SaveData } from "../../tools/saving/SaveData";
 
 export class IgtSpecialEvents extends IgtFeature {
 	events: AbstractSpecialEvent[];

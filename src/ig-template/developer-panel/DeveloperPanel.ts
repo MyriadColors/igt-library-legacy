@@ -1,4 +1,4 @@
-import type { DeveloperPanelTab } from "@/ig-template/developer-panel/DeveloperPanelTab";
+import type { DeveloperPanelTab } from "./DeveloperPanelTab";
 
 export class DeveloperPanel {
 	tabs: DeveloperPanelTab[];

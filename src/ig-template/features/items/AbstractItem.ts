@@ -1,4 +1,4 @@
-import type { Saveable } from "@/ig-template/tools/saving/Saveable";
+import type { Saveable } from "../../tools/saving/Saveable";
 import type { ItemId } from "./ItemId";
 import type { ItemType } from "./ItemType";
 

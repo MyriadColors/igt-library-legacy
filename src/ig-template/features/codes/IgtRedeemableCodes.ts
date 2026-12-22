@@ -1,6 +1,6 @@
-import type { RedeemableCode } from "@/ig-template/features/codes/RedeemableCode";
-import { RedeemableCodesSaveData } from "@/ig-template/features/codes/RedeemableCodesSaveData";
-import { IgtFeature } from "@/ig-template/features/IgtFeature";
+import type { RedeemableCode } from "./RedeemableCode";
+import { RedeemableCodesSaveData } from "./RedeemableCodesSaveData";
+import { IgtFeature } from "../IgtFeature";
 
 export class IgtRedeemableCodes extends IgtFeature {
 	list: RedeemableCode[];

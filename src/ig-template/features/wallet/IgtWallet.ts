@@ -2,8 +2,8 @@ import {
 	type ISimpleEvent,
 	SimpleEventDispatcher,
 } from "strongly-typed-events";
-import { IgtFeature } from "@/ig-template/features/IgtFeature";
-import type { WalletSaveData } from "@/ig-template/features/wallet/WalletSaveData";
+import { IgtFeature } from "../IgtFeature";
+import type { WalletSaveData } from "./WalletSaveData";
 import type { Currency } from "./Currency";
 import type { CurrencyType } from "./CurrencyType";
 

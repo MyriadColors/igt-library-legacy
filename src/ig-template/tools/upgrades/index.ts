@@ -1,7 +1,7 @@
-export { ContinuousUpgrade } from "@/ig-template/tools/upgrades/ContinuousUpgrade";
-export { DiscreteUpgrade } from "@/ig-template/tools/upgrades/DiscreteUpgrade";
-export { IgtAbstractUpgrade } from "@/ig-template/tools/upgrades/IgtAbstractUpgrade";
-export { SingleLevelUpgrade } from "@/ig-template/tools/upgrades/SingleLevelUpgrade";
-export type { UpgradeId } from "@/ig-template/tools/upgrades/UpgradeId";
-export type { UpgradeSaveData } from "@/ig-template/tools/upgrades/UpgradeSaveData";
-export type { UpgradeType } from "@/ig-template/tools/upgrades/UpgradeType";
+export { ContinuousUpgrade } from "./ContinuousUpgrade";
+export { DiscreteUpgrade } from "./DiscreteUpgrade";
+export { IgtAbstractUpgrade } from "./IgtAbstractUpgrade";
+export { SingleLevelUpgrade } from "./SingleLevelUpgrade";
+export type { UpgradeId } from "./UpgradeId";
+export type { UpgradeSaveData } from "./UpgradeSaveData";
+export type { UpgradeType } from "./UpgradeType";

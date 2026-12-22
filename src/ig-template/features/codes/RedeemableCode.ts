@@ -1,4 +1,4 @@
-import type { RedeemableCodeId } from "@/ig-template/features/codes/RedeemableCodeId";
+import type { RedeemableCodeId } from "./RedeemableCodeId";
 
 export class RedeemableCode {
 	id: RedeemableCodeId;

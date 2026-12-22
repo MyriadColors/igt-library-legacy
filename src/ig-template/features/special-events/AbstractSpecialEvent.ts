@@ -1,7 +1,7 @@
-import { SpecialEventDateState } from "@/ig-template/features/special-events/SpecialEventDateState";
-import type { SpecialEventId } from "@/ig-template/features/special-events/SpecialEventId";
-import { NoRequirement } from "@/ig-template/tools/requirements/NoRequirement";
-import type { Requirement } from "@/ig-template/tools/requirements/Requirement";
+import { SpecialEventDateState } from "./SpecialEventDateState";
+import type { SpecialEventId } from "./SpecialEventId";
+import { NoRequirement } from "../../tools/requirements/NoRequirement";
+import type { Requirement } from "../../tools/requirements/Requirement";
 
 /**
  * Abstract Special Event. Override if you need custom timing functions.

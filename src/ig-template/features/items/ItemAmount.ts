@@ -1,4 +1,4 @@
-import type { ItemId } from "@/ig-template/features/items/ItemId";
+import type { ItemId } from "./ItemId";
 
 export class ItemAmount {
 	id: ItemId;

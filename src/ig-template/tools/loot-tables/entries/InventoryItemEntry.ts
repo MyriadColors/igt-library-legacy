@@ -1,10 +1,10 @@
-import type { IgtInventory } from "@/ig-template/features/inventory/IgtInventory";
-import type { AbstractItem } from "@/ig-template/features/items/AbstractItem";
-import { IgtLootEntry } from "@/ig-template/tools/loot-tables/entries/IgtLootEntry";
-import { InventoryItemLoot } from "@/ig-template/tools/loot-tables/rewards/InventoryItemLoot";
-import { IntRange } from "@/ig-template/tools/probability/IntRange";
-import { NoRequirement } from "@/ig-template/tools/requirements/NoRequirement";
-import type { Requirement } from "@/ig-template/tools/requirements/Requirement";
+import type { IgtInventory } from "../../../features/inventory/IgtInventory";
+import type { AbstractItem } from "../../../features/items/AbstractItem";
+import { IgtLootEntry } from "./IgtLootEntry";
+import { InventoryItemLoot } from "../rewards/InventoryItemLoot";
+import { IntRange } from "../../probability/IntRange";
+import { NoRequirement } from "../../requirements/NoRequirement";
+import type { Requirement } from "../../requirements/Requirement";
 
 export class InventoryItemEntry extends IgtLootEntry {
 	_inventory: IgtInventory;

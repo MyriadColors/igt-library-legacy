@@ -1,10 +1,10 @@
-import type { CurrencyType } from "@/ig-template/features/wallet/CurrencyType";
-import type { IgtWallet } from "@/ig-template/features/wallet/IgtWallet";
-import { IgtLootEntry } from "@/ig-template/tools/loot-tables/entries/IgtLootEntry";
-import { CurrencyLoot } from "@/ig-template/tools/loot-tables/rewards/CurrencyLoot";
-import type { IntRange } from "@/ig-template/tools/probability/IntRange";
-import { NoRequirement } from "@/ig-template/tools/requirements/NoRequirement";
-import type { Requirement } from "@/ig-template/tools/requirements/Requirement";
+import type { CurrencyType } from "../../../features/wallet/CurrencyType";
+import type { IgtWallet } from "../../../features/wallet/IgtWallet";
+import { IgtLootEntry } from "./IgtLootEntry";
+import { CurrencyLoot } from "../rewards/CurrencyLoot";
+import type { IntRange } from "../../probability/IntRange";
+import { NoRequirement } from "../../requirements/NoRequirement";
+import type { Requirement } from "../../requirements/Requirement";
 
 export class CurrencyEntry extends IgtLootEntry {
 	_wallet: IgtWallet;

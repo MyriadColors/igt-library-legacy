@@ -1,16 +1,17 @@
-import dts from 'vite-plugin-dts';
-import tsconfigPaths from 'vite-tsconfig-paths';
 import { defineConfig } from 'vitest/config';
 import pkg from './package.json' with { type: 'json' };
 
 export default defineConfig({
+  resolve: {
+    tsconfigPaths: true,
+  },
   test: {
     environment: 'jsdom',
   },
   build: {
     lib: {
       entry: 'src/index.ts',
-      fileName: 'index.js',
+      fileName: 'index',
       formats: ['es'], // pure ESM package
     },
     rollupOptions: {
@@ -22,10 +23,4 @@ export default defineConfig({
     target: 'esnext', // transpile as little as possible
   },
 
-  plugins: [
-    dts({
-      rollupTypes: true,
-    }),
-    tsconfigPaths(),
-  ],
 });

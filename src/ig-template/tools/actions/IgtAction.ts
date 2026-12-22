@@ -2,9 +2,9 @@ import {
 	type ISimpleEvent,
 	SimpleEventDispatcher,
 } from "strongly-typed-events";
-import { NoRequirement } from "@/ig-template/tools/requirements/NoRequirement";
-import { Progress } from "@/ig-template/tools/requirements/Progress";
-import type { Requirement } from "@/ig-template/tools/requirements/Requirement";
+import { NoRequirement } from "../requirements/NoRequirement";
+import { Progress } from "../requirements/Progress";
+import type { Requirement } from "../requirements/Requirement";
 
 export abstract class IgtAction {
 	description: string;

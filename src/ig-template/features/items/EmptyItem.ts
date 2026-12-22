@@ -1,4 +1,4 @@
-import { AbstractItem } from "@/ig-template/features/items/AbstractItem";
+import { AbstractItem } from "./AbstractItem";
 
 /**
  * Empty item that is used to fill up empty inventory slots

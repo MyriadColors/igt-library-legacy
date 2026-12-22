@@ -1,3 +1,3 @@
-export { ContinuousExpLevel } from "@/ig-template/tools/exp-level/ContinuousExpLevel";
-export { DiscreteExpLevel } from "@/ig-template/tools/exp-level/DiscreteExpLevel";
-export { IgtExpLevel } from "@/ig-template/tools/exp-level/IgtExpLevel";
+export { ContinuousExpLevel } from "./ContinuousExpLevel";
+export { DiscreteExpLevel } from "./DiscreteExpLevel";
+export { IgtExpLevel } from "./IgtExpLevel";

@@ -1,5 +1,5 @@
-import type { NumberStatistic } from "@/ig-template/features/statistics/NumberStatistic";
-import { Requirement } from "@/ig-template/tools/requirements/Requirement";
+import type { NumberStatistic } from "../NumberStatistic";
+import { Requirement } from "../../../tools/requirements/Requirement";
 
 export class NumberStatisticRequirement extends Requirement {
 	statistic: NumberStatistic;

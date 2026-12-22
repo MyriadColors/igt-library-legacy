@@ -2,13 +2,13 @@
  * Statistics class to keep track of increasing numbers
  */
 
-import { IgtFeature } from "@/ig-template/features/IgtFeature";
-import type { AbstractStatistic } from "@/ig-template/features/statistics/AbstractStatistic";
-import { ArrayStatistic } from "@/ig-template/features/statistics/ArrayStatistic";
-import { DictStatistic } from "@/ig-template/features/statistics/DictStatistic";
-import { NumberStatistic } from "@/ig-template/features/statistics/NumberStatistic";
-import type { StatisticId } from "@/ig-template/features/statistics/StatisticId";
-import { StatisticsSaveData } from "@/ig-template/features/statistics/StatisticsSaveData";
+import { IgtFeature } from "../IgtFeature";
+import type { AbstractStatistic } from "./AbstractStatistic";
+import { ArrayStatistic } from "./ArrayStatistic";
+import { DictStatistic } from "./DictStatistic";
+import { NumberStatistic } from "./NumberStatistic";
+import type { StatisticId } from "./StatisticId";
+import { StatisticsSaveData } from "./StatisticsSaveData";
 
 export class IgtStatistics extends IgtFeature {
 	list: Record<StatisticId, AbstractStatistic>;

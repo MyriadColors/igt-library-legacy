@@ -1,6 +1,6 @@
-import { AbstractItem } from "@/ig-template/features/items/AbstractItem";
-import type { ItemId } from "@/ig-template/features/items/ItemId";
-import type { ItemType } from "@/ig-template/features/items/ItemType";
+import { AbstractItem } from "./AbstractItem";
+import type { ItemId } from "./ItemId";
+import type { ItemType } from "./ItemType";
 
 /**
  * This item can store custom data that is also saved.

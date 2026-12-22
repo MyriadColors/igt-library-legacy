@@ -1,6 +1,6 @@
-import type { IgtKeyItems } from "@/ig-template/features/key-items/IgtKeyItems";
-import type { KeyItemId } from "@/ig-template/features/key-items/KeyItemId";
-import { Requirement } from "@/ig-template/tools/requirements/Requirement";
+import type { IgtKeyItems } from "./IgtKeyItems";
+import type { KeyItemId } from "./KeyItemId";
+import { Requirement } from "../../tools/requirements/Requirement";
 
 export class KeyItemRequirement extends Requirement {
 	_keyItems: IgtKeyItems;

@@ -2,21 +2,21 @@ import {
 	type ISimpleEvent,
 	SimpleEventDispatcher,
 } from "strongly-typed-events";
-import { DeveloperPanel } from "@/ig-template/developer-panel/DeveloperPanel";
-import { DeveloperPanelTab } from "@/ig-template/developer-panel/DeveloperPanelTab";
-import { ChoiceField } from "@/ig-template/developer-panel/fields/ChoiceField";
-import { DisplayField } from "@/ig-template/developer-panel/fields/DisplayField";
-import { FunctionField } from "@/ig-template/developer-panel/fields/FunctionField";
-import type { IgtFeature } from "@/ig-template/features/IgtFeature";
-import type { CurrencyType } from "@/ig-template/features/wallet/CurrencyType";
-import type { IgtFeatures } from "@/ig-template/IgtFeatures";
-import type { IgtSaveEncoder } from "@/ig-template/tools/saving";
-import { DefaultSaveEncoder } from "@/ig-template/tools/saving/DefaultSaveEncoder";
-import { LocalStorage } from "@/ig-template/tools/saving/LocalStorage";
+import { DeveloperPanel } from "./developer-panel/DeveloperPanel";
+import { DeveloperPanelTab } from "./developer-panel/DeveloperPanelTab";
+import { ChoiceField } from "./developer-panel/fields/ChoiceField";
+import { DisplayField } from "./developer-panel/fields/DisplayField";
+import { FunctionField } from "./developer-panel/fields/FunctionField";
+import type { IgtFeature } from "./features/IgtFeature";
+import type { CurrencyType } from "./features/wallet/CurrencyType";
+import type { IgtFeatures } from "./IgtFeatures";
+import type { IgtSaveEncoder } from "./tools/saving";
+import { DefaultSaveEncoder } from "./tools/saving/DefaultSaveEncoder";
+import { LocalStorage } from "./tools/saving/LocalStorage";
 import { GameState } from "./GameState";
 
 export abstract class IgtGame {
-	protected _tickInterval: NodeJS.Timeout | null = null;
+	protected _tickInterval: ReturnType<typeof setInterval> | null = null;
 
 	/**
 	 * Object with registered features. If you want them as a list use this.featureList

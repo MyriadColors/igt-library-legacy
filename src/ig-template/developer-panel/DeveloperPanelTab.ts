@@ -1,4 +1,4 @@
-import type { AbstractField } from "@/ig-template/developer-panel/fields/AbstractField";
+import type { AbstractField } from "./fields/AbstractField";
 
 export class DeveloperPanelTab {
 	label: string;

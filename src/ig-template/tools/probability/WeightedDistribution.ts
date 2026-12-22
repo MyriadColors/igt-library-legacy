@@ -1,5 +1,5 @@
-import type { Outcome } from "@/ig-template/tools/probability/Outcome";
-import { Random } from "@/ig-template/tools/probability/Random";
+import type { Outcome } from "./Outcome";
+import { Random } from "./Random";
 
 export class WeightedDistribution<T> {
 	outcomes: Outcome<T>[];

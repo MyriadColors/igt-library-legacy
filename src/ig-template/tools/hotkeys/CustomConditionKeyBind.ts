@@ -1,6 +1,6 @@
-import { KeyBind } from "@/ig-template/tools/hotkeys/KeyBind";
-import { KeyEventType } from "@/ig-template/tools/hotkeys/KeyEventType";
-import { BooleanRequirement } from "@/ig-template/tools/requirements/BooleanRequirement";
+import { KeyBind } from "./KeyBind";
+import { KeyEventType } from "./KeyEventType";
+import { BooleanRequirement } from "../requirements/BooleanRequirement";
 
 /**
  * A KeyBind helper class that allows you to pass any arbitrary condition you might have.

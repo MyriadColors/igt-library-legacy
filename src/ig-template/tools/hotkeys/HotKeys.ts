@@ -1,7 +1,7 @@
 import Mousetrap from "mousetrap";
-import type { KeyBind } from "@/ig-template/tools/hotkeys/KeyBind";
-import type { KeyBindDescription } from "@/ig-template/tools/hotkeys/KeyBindDescription";
-import { KeyEventType } from "@/ig-template/tools/hotkeys/KeyEventType";
+import type { KeyBind } from "./KeyBind";
+import type { KeyBindDescription } from "./KeyBindDescription";
+import { KeyEventType } from "./KeyEventType";
 
 /**
  * Easily add KeyBinds from anywhere in your codebase.

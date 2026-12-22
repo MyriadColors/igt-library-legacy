@@ -1,6 +1,6 @@
-import type { SettingsValue } from "@/ig-template/features/settings/SettingsValueType";
-import { NoRequirement } from "@/ig-template/tools/requirements/NoRequirement";
-import type { Requirement } from "@/ig-template/tools/requirements/Requirement";
+import type { SettingsValue } from "./SettingsValueType";
+import { NoRequirement } from "../../tools/requirements/NoRequirement";
+import type { Requirement } from "../../tools/requirements/Requirement";
 
 export class SettingOption {
 	displayText: string;

@@ -1,6 +1,6 @@
-import type { IgtKeyItems } from "@/ig-template/features/key-items/IgtKeyItems";
-import type { KeyItem } from "@/ig-template/features/key-items/KeyItem";
-import { IgtLoot } from "@/ig-template/tools/loot-tables/rewards/IgtLoot";
+import type { IgtKeyItems } from "../../../features/key-items/IgtKeyItems";
+import type { KeyItem } from "../../../features/key-items/KeyItem";
+import { IgtLoot } from "./IgtLoot";
 
 export class KeyItemLoot extends IgtLoot {
 	loot: KeyItem;

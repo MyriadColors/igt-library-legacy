@@ -1,10 +1,10 @@
 /* eslint-disable @typescript-eslint/no-unused-vars */
 
-import type { AbstractField } from "@/ig-template/developer-panel/fields/AbstractField";
-import type { CurrencyType } from "@/ig-template/features/wallet/CurrencyType";
-import type { IgtFeatures } from "@/ig-template/IgtFeatures";
-import type { Saveable } from "@/ig-template/tools/saving/Saveable";
-import type { SaveData } from "@/ig-template/tools/saving/SaveData";
+import type { AbstractField } from "../developer-panel/fields/AbstractField";
+import type { CurrencyType } from "./wallet/CurrencyType";
+import type { IgtFeatures } from "../IgtFeatures";
+import type { Saveable } from "../tools/saving/Saveable";
+import type { SaveData } from "../tools/saving/SaveData";
 
 /**
  * An abstract class that all features should extend from.

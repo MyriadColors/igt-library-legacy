@@ -1,6 +1,6 @@
-import { KeyEventType } from "@/ig-template/tools/hotkeys/KeyEventType";
-import { NoRequirement } from "@/ig-template/tools/requirements/NoRequirement";
-import type { Requirement } from "@/ig-template/tools/requirements/Requirement";
+import { KeyEventType } from "./KeyEventType";
+import { NoRequirement } from "../requirements/NoRequirement";
+import type { Requirement } from "../requirements/Requirement";
 
 export class KeyBind {
 	keys: string | string[];

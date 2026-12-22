@@ -1,5 +1,5 @@
-export { CustomConditionKeyBind } from "@/ig-template/tools/hotkeys/CustomConditionKeyBind";
-export { HotKeys } from "@/ig-template/tools/hotkeys/HotKeys";
-export { KeyBind } from "@/ig-template/tools/hotkeys/KeyBind";
-export type { KeyBindDescription } from "@/ig-template/tools/hotkeys/KeyBindDescription";
-export { KeyEventType } from "@/ig-template/tools/hotkeys/KeyEventType";
+export { CustomConditionKeyBind } from "./CustomConditionKeyBind";
+export { HotKeys } from "./HotKeys";
+export { KeyBind } from "./KeyBind";
+export type { KeyBindDescription } from "./KeyBindDescription";
+export { KeyEventType } from "./KeyEventType";

@@ -2,10 +2,10 @@ import {
 	type ISimpleEvent,
 	SimpleEventDispatcher,
 } from "strongly-typed-events";
-import { IgtFeature } from "@/ig-template/features/IgtFeature";
-import type { KeyItem } from "@/ig-template/features/key-items/KeyItem";
-import type { KeyItemId } from "@/ig-template/features/key-items/KeyItemId";
-import type { KeyItemSaveData } from "@/ig-template/features/key-items/KeyItemSaveData";
+import { IgtFeature } from "../IgtFeature";
+import type { KeyItem } from "./KeyItem";
+import type { KeyItemId } from "./KeyItemId";
+import type { KeyItemSaveData } from "./KeyItemSaveData";
 
 export class IgtKeyItems extends IgtFeature {
 	list: Record<KeyItemId, KeyItem>;

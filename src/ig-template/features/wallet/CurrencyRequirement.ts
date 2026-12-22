@@ -1,6 +1,6 @@
-import type { CurrencyType } from "@/ig-template/features/wallet/CurrencyType";
-import type { IgtWallet } from "@/ig-template/features/wallet/IgtWallet";
-import { Requirement } from "@/ig-template/tools/requirements/Requirement";
+import type { CurrencyType } from "./CurrencyType";
+import type { IgtWallet } from "./IgtWallet";
+import { Requirement } from "../../tools/requirements/Requirement";
 
 export class CurrencyRequirement extends Requirement {
 	private _wallet: IgtWallet;

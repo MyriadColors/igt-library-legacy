@@ -1,6 +1,6 @@
-import type { IgtInventory } from "@/ig-template/features/inventory/IgtInventory";
-import type { AbstractItem } from "@/ig-template/features/items/AbstractItem";
-import { IgtLoot } from "@/ig-template/tools/loot-tables/rewards/IgtLoot";
+import type { IgtInventory } from "../../../features/inventory/IgtInventory";
+import type { AbstractItem } from "../../../features/items/AbstractItem";
+import { IgtLoot } from "./IgtLoot";
 
 export class InventoryItemLoot extends IgtLoot {
 	loot: AbstractItem;

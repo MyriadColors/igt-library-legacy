@@ -1,7 +1,7 @@
-import { Setting } from "@/ig-template/features/settings/Setting";
-import type { SettingId } from "@/ig-template/features/settings/SettingId";
-import { SettingOption } from "@/ig-template/features/settings/SettingOption";
-import type { Requirement } from "@/ig-template/tools/requirements/Requirement";
+import { Setting } from "./Setting";
+import type { SettingId } from "./SettingId";
+import { SettingOption } from "./SettingOption";
+import type { Requirement } from "../../tools/requirements/Requirement";
 
 /**
  * A setting which allows any floating point value between min and max (both inclusive).

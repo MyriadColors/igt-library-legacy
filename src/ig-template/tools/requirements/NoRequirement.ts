@@ -1,4 +1,4 @@
-import { Requirement } from "@/ig-template/tools/requirements/Requirement";
+import { Requirement } from "./Requirement";
 
 /**
  * A requirement that is always completed

@@ -1,5 +1,5 @@
-import type { KeyItemId } from "@/ig-template/features/key-items/KeyItemId";
-import type { SaveData } from "@/ig-template/tools/saving/SaveData";
+import type { KeyItemId } from "./KeyItemId";
+import type { SaveData } from "../../tools/saving/SaveData";
 
 export interface KeyItemSaveData extends SaveData {
 	list: KeyItemId[];

@@ -1,6 +1,6 @@
-import { Achievement } from "@/ig-template/features/achievements/Achievement";
-import type { AchievementId } from "@/ig-template/features/achievements/AchievementId";
-import { ManualRequirement } from "@/ig-template/tools/requirements/ManualRequirement";
+import { Achievement } from "./Achievement";
+import type { AchievementId } from "./AchievementId";
+import { ManualRequirement } from "../../tools/requirements/ManualRequirement";
 
 export class CustomAchievement extends Achievement {
 	constructor(

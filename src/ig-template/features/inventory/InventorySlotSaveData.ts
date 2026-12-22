@@ -1,4 +1,4 @@
-import type { ItemId } from "@/ig-template/features/items/ItemId";
+import type { ItemId } from "../items/ItemId";
 
 export interface InventorySlotSaveData {
 	id: ItemId;

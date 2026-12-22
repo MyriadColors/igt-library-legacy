@@ -1,7 +1,7 @@
-import type { Currency } from "@/ig-template/features/wallet/Currency";
-import { IgtAbstractUpgrade } from "@/ig-template/tools/upgrades/IgtAbstractUpgrade";
-import type { UpgradeId } from "@/ig-template/tools/upgrades/UpgradeId";
-import type { UpgradeType } from "@/ig-template/tools/upgrades/UpgradeType";
+import type { Currency } from "../../features/wallet/Currency";
+import { IgtAbstractUpgrade } from "./IgtAbstractUpgrade";
+import type { UpgradeId } from "./UpgradeId";
+import type { UpgradeType } from "./UpgradeType";
 
 export class ContinuousUpgrade extends IgtAbstractUpgrade {
 	bonusFunc: (level: number) => number;

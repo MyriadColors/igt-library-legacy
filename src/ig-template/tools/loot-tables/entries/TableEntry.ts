@@ -1,10 +1,10 @@
-import type { LootTables } from "@/ig-template/features/loot-tables/LootTables";
-import { IgtLootEntry } from "@/ig-template/tools/loot-tables/entries/IgtLootEntry";
-import type { LootTableId } from "@/ig-template/tools/loot-tables/LootTableId";
-import type { IgtLoot } from "@/ig-template/tools/loot-tables/rewards/IgtLoot";
-import { IntRange } from "@/ig-template/tools/probability/IntRange";
-import { NoRequirement } from "@/ig-template/tools/requirements/NoRequirement";
-import type { Requirement } from "@/ig-template/tools/requirements/Requirement";
+import type { LootTables } from "../../../features/loot-tables/LootTables";
+import { IgtLootEntry } from "./IgtLootEntry";
+import type { LootTableId } from "../LootTableId";
+import type { IgtLoot } from "../rewards/IgtLoot";
+import { IntRange } from "../../probability/IntRange";
+import { NoRequirement } from "../../requirements/NoRequirement";
+import type { Requirement } from "../../requirements/Requirement";
 
 export class TableEntry extends IgtLootEntry {
 	_lootTables: LootTables;

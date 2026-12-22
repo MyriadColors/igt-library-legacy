@@ -1,4 +1,4 @@
-import type { AbstractItem } from "@/ig-template/features/items/AbstractItem";
+import type { AbstractItem } from "../items/AbstractItem";
 
 export class InventorySlot {
 	item: AbstractItem;

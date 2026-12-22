@@ -1,13 +1,13 @@
 // Entries
-export { CurrencyEntry } from "@/ig-template/tools/loot-tables/entries/CurrencyEntry";
-export { IgtLootEntry } from "@/ig-template/tools/loot-tables/entries/IgtLootEntry";
-export { InventoryItemEntry } from "@/ig-template/tools/loot-tables/entries/InventoryItemEntry";
-export { KeyItemEntry } from "@/ig-template/tools/loot-tables/entries/KeyItemEntry";
-export { TableEntry } from "@/ig-template/tools/loot-tables/entries/TableEntry";
-export { LootTable } from "@/ig-template/tools/loot-tables/LootTable";
+export { CurrencyEntry } from "./entries/CurrencyEntry";
+export { IgtLootEntry } from "./entries/IgtLootEntry";
+export { InventoryItemEntry } from "./entries/InventoryItemEntry";
+export { KeyItemEntry } from "./entries/KeyItemEntry";
+export { TableEntry } from "./entries/TableEntry";
+export { LootTable } from "./LootTable";
 
 // Rewards
-export { CurrencyLoot } from "@/ig-template/tools/loot-tables/rewards/CurrencyLoot";
-export { IgtLoot } from "@/ig-template/tools/loot-tables/rewards/IgtLoot";
-export { InventoryItemLoot } from "@/ig-template/tools/loot-tables/rewards/InventoryItemLoot";
-export { KeyItemLoot } from "@/ig-template/tools/loot-tables/rewards/KeyItemLoot";
+export { CurrencyLoot } from "./rewards/CurrencyLoot";
+export { IgtLoot } from "./rewards/IgtLoot";
+export { InventoryItemLoot } from "./rewards/InventoryItemLoot";
+export { KeyItemLoot } from "./rewards/KeyItemLoot";

@@ -1,6 +1,6 @@
-import type { AchievementId } from "@/ig-template/features/achievements/AchievementId";
-import type { Progress } from "@/ig-template/tools/requirements/Progress";
-import type { Requirement } from "@/ig-template/tools/requirements/Requirement";
+import type { AchievementId } from "./AchievementId";
+import type { Progress } from "../../tools/requirements/Progress";
+import type { Requirement } from "../../tools/requirements/Requirement";
 
 export class Achievement {
 	public key: AchievementId;

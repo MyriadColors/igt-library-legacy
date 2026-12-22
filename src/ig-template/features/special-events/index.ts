@@ -1,5 +1,5 @@
-export { AbstractSpecialEvent } from "@/ig-template/features/special-events/AbstractSpecialEvent";
-export { IgtSpecialEvents } from "@/ig-template/features/special-events/IgtSpecialEvents";
-export { SpecialEvent } from "@/ig-template/features/special-events/SpecialEvent";
-export { SpecialEventDateState } from "@/ig-template/features/special-events/SpecialEventDateState";
-export { WeeklySpecialEvent } from "@/ig-template/features/special-events/WeeklySpecialEvent";
+export { AbstractSpecialEvent } from "./AbstractSpecialEvent";
+export { IgtSpecialEvents } from "./IgtSpecialEvents";
+export { SpecialEvent } from "./SpecialEvent";
+export { SpecialEventDateState } from "./SpecialEventDateState";
+export { WeeklySpecialEvent } from "./WeeklySpecialEvent";

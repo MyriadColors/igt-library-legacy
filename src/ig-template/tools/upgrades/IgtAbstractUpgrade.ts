@@ -2,12 +2,12 @@
  * Generic upgrade class
  */
 
-import type { Currency } from "@/ig-template/features/wallet/Currency";
-import type { IgtWallet } from "@/ig-template/features/wallet/IgtWallet";
-import type { Saveable } from "@/ig-template/tools/saving/Saveable";
-import type { UpgradeId } from "@/ig-template/tools/upgrades/UpgradeId";
-import type { UpgradeSaveData } from "@/ig-template/tools/upgrades/UpgradeSaveData";
-import type { UpgradeType } from "@/ig-template/tools/upgrades/UpgradeType";
+import type { Currency } from "../../features/wallet/Currency";
+import type { IgtWallet } from "../../features/wallet/IgtWallet";
+import type { Saveable } from "../saving/Saveable";
+import type { UpgradeId } from "./UpgradeId";
+import type { UpgradeSaveData } from "./UpgradeSaveData";
+import type { UpgradeType } from "./UpgradeType";
 
 export abstract class IgtAbstractUpgrade implements Saveable {
 	id: UpgradeId;

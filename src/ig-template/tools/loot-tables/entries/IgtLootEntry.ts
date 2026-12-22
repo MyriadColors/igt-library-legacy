@@ -1,7 +1,7 @@
-import type { IgtLoot } from "@/ig-template/tools/loot-tables/rewards/IgtLoot";
-import { IntRange } from "@/ig-template/tools/probability/IntRange";
-import { NoRequirement } from "@/ig-template/tools/requirements/NoRequirement";
-import type { Requirement } from "@/ig-template/tools/requirements/Requirement";
+import type { IgtLoot } from "../rewards/IgtLoot";
+import { IntRange } from "../../probability/IntRange";
+import { NoRequirement } from "../../requirements/NoRequirement";
+import type { Requirement } from "../../requirements/Requirement";
 
 export abstract class IgtLootEntry {
 	public weight: number;

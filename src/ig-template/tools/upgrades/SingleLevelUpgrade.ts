@@ -1,7 +1,7 @@
-import type { Currency } from "@/ig-template/features/wallet/Currency";
-import { DiscreteUpgrade } from "@/ig-template/tools/upgrades/DiscreteUpgrade";
-import type { UpgradeId } from "@/ig-template/tools/upgrades/UpgradeId";
-import type { UpgradeType } from "@/ig-template/tools/upgrades/UpgradeType";
+import type { Currency } from "../../features/wallet/Currency";
+import { DiscreteUpgrade } from "./DiscreteUpgrade";
+import type { UpgradeId } from "./UpgradeId";
+import type { UpgradeType } from "./UpgradeType";
 
 /**
  * An upgrade with a max level of 1

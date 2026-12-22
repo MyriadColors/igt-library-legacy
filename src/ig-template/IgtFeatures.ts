@@ -1,13 +1,13 @@
-import type { IgtAchievements } from "@/ig-template/features/achievements/IgtAchievements";
-import type { IgtRedeemableCodes } from "@/ig-template/features/codes/IgtRedeemableCodes";
-import type { IgtInventory } from "@/ig-template/features/inventory/IgtInventory";
-import type { IgtItemList } from "@/ig-template/features/items/IgtItemList";
-import type { IgtKeyItems } from "@/ig-template/features/key-items/IgtKeyItems";
-import type { LootTables } from "@/ig-template/features/loot-tables/LootTables";
-import type { IgtSettings } from "@/ig-template/features/settings/IgtSettings";
-import type { IgtSpecialEvents } from "@/ig-template/features/special-events/IgtSpecialEvents";
-import type { IgtStatistics } from "@/ig-template/features/statistics/IgtStatistics";
-import type { IgtWallet } from "@/ig-template/features/wallet/IgtWallet";
+import type { IgtAchievements } from "./features/achievements/IgtAchievements";
+import type { IgtRedeemableCodes } from "./features/codes/IgtRedeemableCodes";
+import type { IgtInventory } from "./features/inventory/IgtInventory";
+import type { IgtItemList } from "./features/items/IgtItemList";
+import type { IgtKeyItems } from "./features/key-items/IgtKeyItems";
+import type { LootTables } from "./features/loot-tables/LootTables";
+import type { IgtSettings } from "./features/settings/IgtSettings";
+import type { IgtSpecialEvents } from "./features/special-events/IgtSpecialEvents";
+import type { IgtStatistics } from "./features/statistics/IgtStatistics";
+import type { IgtWallet } from "./features/wallet/IgtWallet";
 
 export interface IgtFeatures {
 	wallet?: IgtWallet;

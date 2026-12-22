@@ -1,7 +1,7 @@
-import { Currency } from "@/ig-template/features/wallet/Currency";
-import type { CurrencyType } from "@/ig-template/features/wallet/CurrencyType";
-import type { IgtWallet } from "@/ig-template/features/wallet/IgtWallet";
-import { IgtLoot } from "@/ig-template/tools/loot-tables/rewards/IgtLoot";
+import { Currency } from "../../../features/wallet/Currency";
+import type { CurrencyType } from "../../../features/wallet/CurrencyType";
+import type { IgtWallet } from "../../../features/wallet/IgtWallet";
+import { IgtLoot } from "./IgtLoot";
 
 export class CurrencyLoot extends IgtLoot {
 	loot: CurrencyType;
