@@ -41,8 +41,10 @@ export class IgtStatistics extends IgtFeature {
 			console.warn(`Trying to treat ${id} as ArrayStatistic but it's not.`);
 			return;
 		}
-		const newValue = statistic.value[index] + amount;
-		statistic.value.splice(index, 1, newValue);
+		while (statistic.value.length <= index) {
+			statistic.value.push(0);
+		}
+		statistic.value[index] += amount;
 	}
 
 	incrementDictStatistic(id: StatisticId, key: string, amount = 1): void {

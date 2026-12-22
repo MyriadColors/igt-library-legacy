@@ -43,9 +43,13 @@ export class Booster {
 			return this.defaultOutput;
 		}
 
-		const costs = currentTier.getCostPerDelta(delta);
+		if (!currentTier.canUse()) {
+			this.currentTierIndex--;
+			return this.defaultOutput;
+		}
 
-		if (!this._wallet.payMultipleIfPossible(costs) || !currentTier.canUse()) {
+		const costs = currentTier.getCostPerDelta(delta);
+		if (!this._wallet.payMultipleIfPossible(costs)) {
 			this.currentTierIndex--;
 			return this.defaultOutput;
 		}
@@ -72,7 +76,7 @@ export class Booster {
 
 	get isActive(): boolean {
 		return (
-			this.currentTierIndex >= 0 && this.currentTierIndex <= this.tiers.length
+			this.currentTierIndex >= 0 && this.currentTierIndex < this.tiers.length
 		);
 	}
 }

@@ -113,4 +113,28 @@ describe("Achievements", () => {
 
 		expect(achievement.unlocked).toBeTruthy();
 	});
+
+	test("leftover time carries over between checks", () => {
+		let checkCount = 0;
+		const countingRequirement = new NoRequirement();
+		Object.defineProperty(countingRequirement, "isCompleted", {
+			get: () => {
+				checkCount++;
+				return false;
+			},
+		});
+		const achievements = new IgtAchievements();
+		achievements.registerAchievement(
+			new Achievement(id, "", "", countingRequirement),
+		);
+
+		achievements.update(1.5);
+		expect(checkCount).toBe(0);
+
+		achievements.update(1.5);
+		expect(checkCount).toBe(1);
+
+		achievements.update(1);
+		expect(checkCount).toBe(2);
+	});
 });

@@ -4,7 +4,7 @@ import {
 } from "strongly-typed-events";
 import { IgtFeature } from "../IgtFeature";
 import type { WalletSaveData } from "./WalletSaveData";
-import type { Currency } from "./Currency";
+import { Currency } from "./Currency";
 import type { CurrencyType } from "./CurrencyType";
 
 export class IgtWallet extends IgtFeature {
@@ -44,15 +44,23 @@ export class IgtWallet extends IgtFeature {
 	 * Gain the specified currency and apply the global multiplier
 	 */
 	public gainCurrency(currency: Currency): void {
-		currency.amount *= this.getCurrencyMultiplier(currency.type);
+		const amount = currency.amount * this.getCurrencyMultiplier(currency.type);
 
-		if (!currency.isValid() || !this.supportsCurrencyType(currency.type)) {
+		if (
+			!Number.isFinite(amount) ||
+			amount < 0 ||
+			!this.supportsCurrencyType(currency.type)
+		) {
 			console.warn(`Could not add currency ${currency.toString()}`);
 			return;
 		}
+		if (amount === 0) {
+			return;
+		}
 
-		this._onCurrencyGain.dispatch(currency);
-		this._currencies[currency.type] += currency.amount;
+		const gained = new Currency(amount, currency.type);
+		this._onCurrencyGain.dispatch(gained);
+		this._currencies[gained.type] += gained.amount;
 	}
 
 	/**
@@ -145,7 +153,7 @@ export class IgtWallet extends IgtFeature {
 	public setCurrencyMultiplier(multiplier: number, type: CurrencyType): void {
 		if (
 			multiplier <= 0 ||
-			isNaN(multiplier) ||
+			!Number.isFinite(multiplier) ||
 			!this.supportsCurrencyType(type)
 		) {
 			return;
@@ -176,6 +184,13 @@ export class IgtWallet extends IgtFeature {
 
 	public load(data: WalletSaveData): void {
 		data.currencies?.forEach((currencyData) => {
+			if (
+				!this.supportsCurrencyType(currencyData.type) ||
+				!Number.isFinite(currencyData.amount) ||
+				currencyData.amount < 0
+			) {
+				return;
+			}
 			this._currencies[currencyData.type] =
 				currencyData.amount ?? this._currencies[currencyData.type];
 		});

@@ -3,6 +3,8 @@ import type { AchievementId } from "./AchievementId";
 import { ManualRequirement } from "../../tools/requirements/ManualRequirement";
 
 export class CustomAchievement extends Achievement {
+	protected _manualRequirement: ManualRequirement;
+
 	constructor(
 		key: AchievementId,
 		title: string,
@@ -10,10 +12,12 @@ export class CustomAchievement extends Achievement {
 		image: string = "",
 		isHidden: boolean = false,
 	) {
-		super(key, title, description, new ManualRequirement(), image, isHidden);
+		const requirement = new ManualRequirement();
+		super(key, title, description, requirement, image, isHidden);
+		this._manualRequirement = requirement;
 	}
 
 	forceComplete(): void {
-		(this.requirement as ManualRequirement).forceCompletion();
+		this._manualRequirement.forceCompletion();
 	}
 }

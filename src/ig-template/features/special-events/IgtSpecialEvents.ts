@@ -37,9 +37,9 @@ export class IgtSpecialEvents extends IgtFeature {
 
 	update(delta: number): void {
 		this._checkCounter += delta;
-		if (this._checkCounter >= this.SPECIAL_EVENT_CHECK_TIME) {
+		while (this._checkCounter >= this.SPECIAL_EVENT_CHECK_TIME) {
 			this.checkForEvents();
-			this._checkCounter = 0;
+			this._checkCounter -= this.SPECIAL_EVENT_CHECK_TIME;
 		}
 	}
 

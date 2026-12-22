@@ -19,4 +19,8 @@ export class InventoryItemLoot extends IgtLoot {
 	equals(other: IgtLoot): boolean {
 		return other instanceof InventoryItemLoot && other.loot.id === this.loot.id;
 	}
+
+	clone(): InventoryItemLoot {
+		return new InventoryItemLoot(this.loot, this.amount, this._inventory);
+	}
 }

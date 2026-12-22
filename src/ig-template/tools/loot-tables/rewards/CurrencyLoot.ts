@@ -24,4 +24,8 @@ export class CurrencyLoot extends IgtLoot {
 	equals(other: IgtLoot): boolean {
 		return other instanceof CurrencyLoot && other.loot === this.loot;
 	}
+
+	clone(): CurrencyLoot {
+		return new CurrencyLoot(this.amount, this.loot, this._wallet);
+	}
 }

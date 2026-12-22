@@ -30,9 +30,9 @@ export class IgtAchievements extends IgtFeature {
 
 	update(delta: number): void {
 		this._checkCounter += delta;
-		if (this._checkCounter >= this.ACHIEVEMENT_CHECK_TIME) {
+		while (this._checkCounter >= this.ACHIEVEMENT_CHECK_TIME) {
 			this.checkForAchievementsCompleted();
-			this._checkCounter = 0;
+			this._checkCounter -= this.ACHIEVEMENT_CHECK_TIME;
 		}
 	}
 

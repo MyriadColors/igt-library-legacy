@@ -3,6 +3,7 @@ import { beforeEach, describe, expect, test } from "vitest";
 import { HotKeys } from "@/ig-template/tools/hotkeys/HotKeys";
 import { KeyBind } from "@/ig-template/tools/hotkeys/KeyBind";
 import type { KeyBindDescription } from "@/ig-template/tools/hotkeys/KeyBindDescription";
+import { KeyEventType } from "@/ig-template/tools/hotkeys/KeyEventType";
 import { NoRequirement } from "@/ig-template/tools/requirements/NoRequirement";
 
 describe("HotKeys", () => {
@@ -92,5 +93,30 @@ describe("HotKeys", () => {
 
 		// Assert
 		expect(actualDescriptions).toEqual(expectedDescriptions);
+	});
+
+	test("removing one event type keeps the other", () => {
+		const keyDownBind = new KeyBind(
+			keys,
+			"keydown",
+			() => {},
+			new NoRequirement(),
+			KeyEventType.KeyDown,
+		);
+		const keyUpBind = new KeyBind(
+			keys,
+			"keyup",
+			() => {},
+			new NoRequirement(),
+			KeyEventType.KeyUp,
+		);
+		HotKeys.addKeyBind(keyDownBind);
+		HotKeys.addKeyBind(keyUpBind);
+
+		HotKeys.removeKeyBind(keys, KeyEventType.KeyDown);
+
+		const descriptions = HotKeys.getKeyBindDescriptions();
+		expect(descriptions.length).toBe(1);
+		expect(descriptions[0].description).toBe("keyup");
 	});
 });

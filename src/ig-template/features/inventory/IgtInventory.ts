@@ -24,9 +24,10 @@ export class IgtInventory extends IgtFeature {
 	constructor(slots: number = 10, saveKey: string = "inventory") {
 		super(saveKey);
 		this.slotCount = slots;
-		this.slots = new Array(this.slotCount).fill(
-			new InventorySlot(new EmptyItem(), 0),
-		) as InventorySlot[];
+		this.slots = Array.from(
+			{ length: this.slotCount },
+			() => new InventorySlot(new EmptyItem(), 0),
+		);
 	}
 
 	initialize(features: IgtFeatures): void {
@@ -319,7 +320,14 @@ export class IgtInventory extends IgtFeature {
 		if (!data.slots) {
 			return;
 		}
+		this.slots = Array.from(
+			{ length: this.slotCount },
+			() => new InventorySlot(new EmptyItem(), 0),
+		);
 		for (let i = 0; i < data.slots.length; i++) {
+			if (i >= this.slots.length) {
+				break;
+			}
 			const slotData: InventorySlotSaveData = data.slots[i];
 			if (slotData.id === "empty") {
 				continue;

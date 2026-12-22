@@ -80,7 +80,10 @@ export abstract class IgtAbstractUpgrade implements Saveable {
 	saveKey: string;
 
 	load(data: UpgradeSaveData): void {
-		this.level = data.level;
+		if (!Number.isFinite(data.level)) {
+			return;
+		}
+		this.level = Math.min(this.maxLevel, Math.max(0, data.level));
 	}
 
 	save(): UpgradeSaveData {

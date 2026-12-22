@@ -19,4 +19,8 @@ export class KeyItemLoot extends IgtLoot {
 	equals(other: IgtLoot): boolean {
 		return other instanceof KeyItemLoot && other.loot.id === this.loot.id;
 	}
+
+	clone(): KeyItemLoot {
+		return new KeyItemLoot(this.loot, this._keyItems);
+	}
 }

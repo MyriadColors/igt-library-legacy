@@ -15,4 +15,9 @@ export abstract class IgtLoot {
 	 * Override to implement comparisons. Used for simplifying the list of loot
 	 */
 	abstract equals(other: IgtLoot): boolean;
+
+	/**
+	 * Return a copy of this loot so merging does not mutate the original
+	 */
+	abstract clone(): IgtLoot;
 }

@@ -71,6 +71,47 @@ describe("Booster", () => {
 		expect(booster.currentTierIndex).toBe(-1);
 	});
 
+	test("Unusable tier does not deduct currency", () => {
+		const booster = new Booster(
+			"Example",
+			[
+				new BoosterTier([new Currency(10, money)], 1.5, "1.5x"),
+				new BoosterTier(
+					[new Currency(100, money)],
+					2,
+					"2x",
+					new ImpossibleRequirement(),
+				),
+			],
+			wallet,
+			1,
+		);
+		booster.currentTierIndex = 1;
+		const before = wallet.getAmount(money);
+
+		const bonus = booster.perform(3);
+
+		expect(bonus).toBe(1);
+		expect(wallet.getAmount(money)).toBe(before);
+		expect(booster.currentTierIndex).toBe(0);
+	});
+
+	test("isActive is false for out of bounds tier index", () => {
+		booster.currentTierIndex = booster.tiers.length;
+		expect(booster.isActive).toBe(false);
+		expect(booster.currentTier).toBeNull();
+	});
+
+	test("Unaffordable tier falls back without charge", () => {
+		wallet.loseCurrency(new Currency(wallet.getAmount(money), money));
+		booster.selectTier(2);
+		const before = wallet.getAmount(money);
+
+		expect(booster.perform(1)).toBe(1);
+		expect(wallet.getAmount(money)).toBe(before);
+		expect(booster.currentTierIndex).toBe(1);
+	});
+
 	test("No wallet throws error", () => {
 		const booster = new Booster("", [], null as unknown as IgtWallet, 1);
 		expect(() => {

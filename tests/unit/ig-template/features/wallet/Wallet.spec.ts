@@ -252,4 +252,38 @@ describe("Wallet", () => {
 		// Act
 		moneyWallet.gainCurrency(new Currency(10, money));
 	});
+
+	test("gaining does not mutate the input currency", () => {
+		moneyWallet.setCurrencyMultiplier(3, money);
+		const input = new Currency(10, money);
+
+		moneyWallet.gainCurrency(input);
+
+		expect(input.amount).toBe(10);
+		expect(moneyWallet.getAmount(money)).toBe(30);
+	});
+
+	test("gaining zero currency is a no-op", () => {
+		moneyWallet.gainCurrency(new Currency(0, money));
+		expect(moneyWallet.getAmount(money)).toBe(0);
+	});
+
+	test("load ignores unsupported currency types and invalid amounts", () => {
+		const wallet = new IgtWallet([money]);
+
+		wallet.load({
+			currencies: [
+				{ type: "money", amount: 10 },
+				{ type: secondary, amount: 5 },
+				{ type: money, amount: Number.NaN },
+				{ type: money, amount: -3 },
+			],
+		});
+
+		expect(wallet.getAmount(money)).toBe(10);
+		expect(wallet.getAmount(secondary)).toBe(0);
+		expect(wallet.save()).toEqual({
+			currencies: [{ type: "money", amount: 10 }],
+		});
+	});
 });

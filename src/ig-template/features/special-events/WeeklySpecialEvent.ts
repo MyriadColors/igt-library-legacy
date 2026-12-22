@@ -31,7 +31,10 @@ export class WeeklySpecialEvent extends SpecialEvent {
 	}
 
 	end(): void {
-		this.increaseWeek();
+		const now = Date.now();
+		while (+this.endTime < now) {
+			this.increaseWeek();
+		}
 		super.end();
 	}
 

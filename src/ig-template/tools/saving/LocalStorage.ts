@@ -10,13 +10,21 @@ export class LocalStorage {
 		localStorage.setItem(key, saveString);
 	}
 
-	// TODO(@Isha) add error handling here
 	public static get(
 		key: string,
 		saveEncoder: IgtSaveEncoder,
-	): Record<string, unknown> {
-		const saveString = saveEncoder.decode(localStorage.getItem(key) as string);
-		return JSON.parse(saveString) as Record<string, unknown>;
+	): Record<string, unknown> | null {
+		const stored = localStorage.getItem(key);
+		if (stored === null) {
+			return null;
+		}
+		try {
+			const saveString = saveEncoder.decode(stored);
+			return JSON.parse(saveString) as Record<string, unknown>;
+		} catch (e) {
+			console.warn(`Could not load save for key ${key}`, e);
+			return null;
+		}
 	}
 
 	public static delete(key: string): void {

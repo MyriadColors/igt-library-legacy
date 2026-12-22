@@ -72,6 +72,9 @@ export class LootTable {
 
 	public getOneFrom(availableLoot: IgtLootEntry[]): IgtLoot[] {
 		const sum = LootTable.calculateWeightSum(availableLoot);
+		if (sum <= 0) {
+			return [];
+		}
 		let draw = Random.floatBetween(0, sum);
 		for (let i = 0; i < availableLoot.length; i++) {
 			if (draw <= availableLoot[i].weight) {
@@ -94,6 +97,9 @@ export class LootTable {
 	public static calculateWeightSum(rewards: IgtLootEntry[]): number {
 		let sum = 0;
 		for (const key of rewards) {
+			if (key.weight < 0) {
+				throw new Error(`Loot weight cannot be negative, got ${key.weight}`);
+			}
 			sum += key.weight;
 		}
 		return sum;
@@ -121,7 +127,7 @@ export class LootTable {
 			if (index !== -1) {
 				ret[index].amount += loot.amount;
 			} else {
-				ret.push(loot);
+				ret.push(loot.clone());
 			}
 		}
 		return ret;

@@ -47,6 +47,13 @@ describe("Number Statistic", () => {
 		expect(arrayStat.value[1]).toBe(3);
 	});
 
+	test("array statistic beyond current length extends the array", () => {
+		statistics.incrementArrayStatistic(arrayStat.id, 4, 2);
+		expect(arrayStat.value.length).toBe(5);
+		expect(arrayStat.value[4]).toBe(2);
+		expect(arrayStat.value.every((value) => !Number.isNaN(value))).toBe(true);
+	});
+
 	test("dict statistic", () => {
 		// Assert
 		statistics.incrementDictStatistic(dictStat.id, "stat1", 3);

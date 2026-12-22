@@ -56,4 +56,16 @@ describe("Discrete Upgrade", () => {
 		discreteUpgrade.load(saveData);
 		expect(discreteUpgrade.level).toBe(1);
 	});
+
+	test("load clamps level to valid range", () => {
+		discreteUpgrade.load({ id, level: 100 });
+		expect(discreteUpgrade.level).toBe(discreteUpgrade.maxLevel);
+
+		discreteUpgrade.load({ id, level: -5 });
+		expect(discreteUpgrade.level).toBe(0);
+
+		discreteUpgrade.load({ id, level: 2 });
+		discreteUpgrade.load({ id, level: Number.NaN });
+		expect(discreteUpgrade.level).toBe(2);
+	});
 });

@@ -1,11 +1,29 @@
 import { beforeEach, describe, expect, test } from "vitest";
 
 import { IgtInventory } from "@/ig-template/features/inventory/IgtInventory";
+import type { InventorySaveData } from "@/ig-template/features/inventory/InventorySaveData";
 import { InventorySlot } from "@/ig-template/features/inventory/InventorySlot";
 import { AbstractConsumable } from "@/ig-template/features/items/AbstractConsumable";
 import { AbstractItem } from "@/ig-template/features/items/AbstractItem";
 import type { ItemId } from "@/ig-template/features/items/ItemId";
+import { IgtItemList } from "@/ig-template/features/items/IgtItemList";
 import type { ItemType } from "@/ig-template/features/items/ItemType";
+
+class ExampleItemList extends IgtItemList {
+	items: Record<string, AbstractItem> = {};
+
+	constructor() {
+		super("test-item-list");
+	}
+
+	getItem(id: ItemId): AbstractItem {
+		const item = this.items[id];
+		if (!item) {
+			throw new Error(`Unknown item ${id}`);
+		}
+		return item;
+	}
+}
 
 export class ExampleItem extends AbstractItem {
 	constructor(id: ItemId, maxStack: number) {
@@ -215,5 +233,50 @@ describe("Inventory", () => {
 		// Assert
 		expect(inventory.isEmpty()).toBe(true);
 		expect(consumable.isConsumed).toBe(true);
+	});
+
+	test("Empty slots are distinct instances", () => {
+		const inventory = new IgtInventory(3);
+		expect(inventory.slots[0]).not.toBe(inventory.slots[1]);
+		expect(inventory.slots[1]).not.toBe(inventory.slots[2]);
+	});
+
+	test("Loading a save replaces existing inventory contents", () => {
+		const itemList = new ExampleItemList();
+		itemList.items[item1.id] = item1;
+		itemList.items[item2.id] = item2;
+		const inventory = new IgtInventory(2);
+		inventory.initialize({ itemList });
+
+		inventory.gainItem(item2, 2);
+
+		const save: InventorySaveData = {
+			slots: [
+				{ id: item1.id, amount: 3, data: {} },
+				{ id: "empty", amount: 0, data: {} },
+			],
+		};
+		inventory.load(save);
+
+		expect(inventory.getTotalAmount(item1.id)).toBe(3);
+		expect(inventory.getTotalAmount(item2.id)).toBe(0);
+		expect(inventory.getAmount(1)).toBe(0);
+	});
+
+	test("Loading a save ignores slots beyond inventory size", () => {
+		const itemList = new ExampleItemList();
+		itemList.items[item1.id] = item1;
+		const inventory = new IgtInventory(1);
+		inventory.initialize({ itemList });
+
+		const save: InventorySaveData = {
+			slots: [
+				{ id: item1.id, amount: 1, data: {} },
+				{ id: item1.id, amount: 2, data: {} },
+			],
+		};
+		expect(() => inventory.load(save)).not.toThrow();
+		expect(inventory.slots.length).toBe(1);
+		expect(inventory.getAmount(0)).toBe(1);
 	});
 });

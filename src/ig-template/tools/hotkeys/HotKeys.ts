@@ -37,9 +37,23 @@ export class HotKeys {
 		action = KeyEventType.KeyDown,
 	): void {
 		HotKeys._keyBinds = HotKeys._keyBinds.filter(
-			(keyBind) => keyBind.keys !== keys,
+			(keyBind) =>
+				keyBind.eventType !== action || !HotKeys.keysEqual(keyBind.keys, keys),
 		);
 		Mousetrap.unbind(keys, action);
+	}
+
+	protected static keysEqual(
+		a: string | string[],
+		b: string | string[],
+	): boolean {
+		if (typeof a === "string" && typeof b === "string") {
+			return a === b;
+		}
+		if (Array.isArray(a) && Array.isArray(b)) {
+			return a.length === b.length && a.every((key, i) => key === b[i]);
+		}
+		return false;
 	}
 
 	/**
